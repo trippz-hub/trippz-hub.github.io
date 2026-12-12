@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Noel Labs Co | Trippz Hub</title>
+  <style>
+    :root {
+      --bg: #0b0d10;
+      --card: #13171d;
+      --border: #232a35;
+      --text: #eef2f6;
+      --muted: #9aa6b8;
+      --accent: #38bdf8;
+      --gold: #f59e0b;
+      --green: #22c55e;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: radial-gradient(circle at top right, #16202e 0%, var(--bg) 55%);
+      color: var(--text);
+      line-height: 1.6;
+      min-height: 100vh;
+    }
+    .wrap { max-width: 980px; margin: 0 auto; padding: 36px 20px 72px; }
+    header {
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;
+      gap: 16px; padding-bottom: 28px; border-bottom: 1px solid var(--border);
+    }
+    .brand { font-size: 1.15rem; font-weight: 800; letter-spacing: 0.04em; text-transform: uppercase; }
+    .brand span { color: var(--accent); }
+    nav { display: flex; gap: 18px; flex-wrap: wrap; }
+    nav a { color: var(--muted); text-decoration: none; font-size: 0.95rem; font-weight: 600; }
+    nav a:hover { color: var(--text); }
+
+    .hero { padding: 56px 0 40px; }
+    .pill {
+      display: inline-block; padding: 5px 12px; border-radius: 999px;
+      background: rgba(56, 189, 248, 0.12); color: var(--accent);
+      font-size: 0.82rem; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase;
+      margin-bottom: 18px;
+    }
+    h1 { font-size: clamp(2rem, 5vw, 3.1rem); line-height: 1.12; margin-bottom: 18px; font-weight: 800; }
+    .sub { font-size: 1.1rem; color: var(--muted); max-width: 680px; margin-bottom: 28px; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 14px; }
+    .btn {
+      display: inline-block; padding: 13px 22px; border-radius: 10px;
+      font-weight: 700; text-decoration: none; font-size: 0.98rem; transition: transform 0.15s ease;
+    }
+    .btn:hover { transform: translateY(-1px); }
+    .btn-primary { background: var(--accent); color: #061018; }
+    .btn-secondary { background: var(--card); color: var(--text); border: 1px solid var(--border); }
+
+    .grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+      gap: 18px; margin-top: 40px;
+    }
+    .card {
+      background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 24px;
+    }
+    .card h2 { font-size: 1.15rem; margin-bottom: 10px; }
+    .card p { color: var(--muted); font-size: 0.95rem; margin-bottom: 14px; }
+    .tag {
+      display: inline-block; font-size: 0.78rem; font-weight: 700; padding: 3px 9px;
+      border-radius: 6px; background: rgba(34, 197, 94, 0.14); color: var(--green); margin-bottom: 10px;
+    }
+    .tag-gold { background: rgba(245, 158, 11, 0.14); color: var(--gold); }
+
+    .section { margin-top: 52px; padding-top: 36px; border-top: 1px solid var(--border); }
+    .section h2 { font-size: 1.5rem; margin-bottom: 12px; }
+    .section p { color: var(--muted); max-width: 720px; }
+    .steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin-top: 22px; }
+    .step { background: #0f1318; border: 1px solid var(--border); border-radius: 12px; padding: 18px; }
+    .step strong { display: block; color: var(--accent); margin-bottom: 6px; }
+
+    footer {
+      margin-top: 64px; padding-top: 24px; border-top: 1px solid var(--border);
+      display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px;
+      color: var(--muted); font-size: 0.9rem;
+    }
+    footer a { color: var(--accent); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">Noel Labs Co <span>// Trippz Hub</span></div>
+      <nav>
+        <a href="#fixes">1-Click Fixes</a>
+        <a href="https://trippz-hub.github.io/1click-fixes-preview/">Full Catalog</a>
+        <a href="#teaching">Trippz &amp; Teaching Room</a>
+        <a href="mailto:noellabsco@outlook.com">Contact</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div class="pill">100% Local · Own Forever · Zero Subscriptions</div>
+      <h1>Simple computer fixes you actually own, plus real-world creative craft.</h1>
+      <p class="sub">
+        No monthly fees. No cloud accounts tracking your files. Every Noel Labs tool runs right on your own Windows PC, backed by plain-English guides anyone can follow.
+      </p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://trippz-hub.github.io/1click-fixes-preview/">Browse 1-Click Fixes</a>
+        <a class="btn btn-secondary" href="mailto:noellabsco@outlook.com?subject=Custom%20Fix%20or%20Starter%20Pack">Request a Custom Fix</a>
+      </div>
+    </section>
+
+    <div class="grid" id="fixes">
+      <div class="card">
+        <span class="tag">FREE STARTER</span>
+        <h2>Free 1-Click Attention Grabber</h2>
+        <p>Start with a universally useful everyday fix for $0 so you can test how clean and safe a local tool feels on your own machine before spending a dime.</p>
+        <a class="btn btn-secondary" href="mailto:noellabsco@outlook.com?subject=Free%20Starter%20Fix">Get the Free Starter</a>
+      </div>
+
+      <div class="card">
+        <span class="tag tag-gold">$7 TO $29 BUNDLES</span>
+        <h2>Single Fixes &amp; Starter Packs</h2>
+        <p>Clean up Downloads in one click, diagnose Wi-Fi without calling support, reset stuck audio or printers, and stop paying monthly for basic utilities.</p>
+        <a class="btn btn-secondary" href="https://trippz-hub.github.io/1click-fixes-preview/">View 40-Tool Catalog</a>
+      </div>
+
+      <div class="card">
+        <span class="tag">LOCAL &amp; PRIVATE</span>
+        <h2>Built for Real People</h2>
+        <p>Every tool is self-contained with plain-English instructions. Zero hidden servers, zero recurring charges, and direct support when you need a custom workflow fix.</p>
+        <a class="btn btn-secondary" href="mailto:noellabsco@outlook.com?subject=Question%20for%20Noel%20Labs%20Co">Email Noel Labs Co</a>
+      </div>
+    </div>
+
+    <section class="section">
+      <h2>How It Works</h2>
+      <p>Built in Edmonton, Alberta for tradespeople, solo offices, and everyday folks tired of bloated subscriptions.</p>
+      <div class="steps">
+        <div class="step">
+          <strong>1. Download Once</strong>
+          Grab your tool or starter pack directly. No account wall or monthly billing.
+        </div>
+        <div class="step">
+          <strong>2. Double-Click &amp; Confirm</strong>
+          Plain-English prompts tell you what will happen before anything moves.
+        </div>
+        <div class="step">
+          <strong>3. Keep It Forever</strong>
+          Your files stay on your machine, and the tool stays yours for life.
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="teaching">
+      <h2>Trippz // The Teaching Room (Coming Soon to trippz.ca)</h2>
+      <p>
+        Alongside Noel Labs Co, this hub is the home base for <strong>Trippz</strong>: lyricism, rhythm grids, pocket breakdowns, and <em>Write It Like You Live It</em>. Real craft, zero fake bars, built to help anyone put truth onto a beat.
+      </p>
+    </section>
+
+    <footer>
+      <div>&copy; 2026 Noel Labs Co / Trippz Hub · Edmonton, AB</div>
+      <div>Direct: <a href="mailto:noellabsco@outlook.com">noellabsco@outlook.com</a></div>
+    </footer>
+  </div>
+</body>
+</html>
